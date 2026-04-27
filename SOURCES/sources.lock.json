@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "xz-5.8.2.tar.xz",
+      "gost12": "def96e12f84e61a2c3f0ff75193ff5d2acf47fce3b958ceea44dddf27308b762",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "xz-5.8.2.tar.xz",
+      "remote_url": "https://tukaani.org/xz/xz-5.8.2.tar.xz",
+      "sha256": "890966ec3f5d5cc151077879e157c0593500a522f413ac50ba26d22a9a145214",
+      "size": 1511132,
+      "token": "https://tukaani.org/xz/xz-5.8.2.tar.xz",
+      "wanted": "xz-5.8.2.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "xz",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.8.2-1",
+    "name": "xz",
+    "release": "1",
+    "version": "5.8.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "xz.spec",
+    "gost12": "1731c7ef2ddf4599422181089b216a344ab76d20e0738059d624ca13bc8b4a6b",
+    "preprocessed_sha256": "22df9b12104657bf8af097c3b386c05ce0a9c5849af85308204775cb1ccc09bd",
+    "sha256": "2a3ffdf2e01da915796682e068faeb442107d2e883cb314053ee434f49249da4"
+  }
+}

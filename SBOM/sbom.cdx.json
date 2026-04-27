@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://tukaani.org/xz"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain AND 0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "xz",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "xz"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.8.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2a3ffdf2e01da915796682e068faeb442107d2e883cb314053ee434f49249da4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "eeccc80b47919b70b23615806db42492c080cbdc2e30cc4bee69e20b80e89d2b"
+        }
+      ],
+      "purl": "pkg:rpm/xz@5.8.2-1",
+      "type": "library",
+      "version": "5.8.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "890966ec3f5d5cc151077879e157c0593500a522f413ac50ba26d22a9a145214"
+        }
+      ],
+      "name": "xz-5.8.2.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://tukaani.org/xz/xz-5.8.2.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "xz-5.8.2.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://tukaani.org/xz"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain AND 0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "xz",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "xz"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.8.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2a3ffdf2e01da915796682e068faeb442107d2e883cb314053ee434f49249da4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "eeccc80b47919b70b23615806db42492c080cbdc2e30cc4bee69e20b80e89d2b"
+        }
+      ],
+      "purl": "pkg:rpm/xz@5.8.2-1",
+      "type": "library",
+      "version": "5.8.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "xz",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "5.8.2-1",
+        "old": "5.8.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "xz",
+        "old": "xz"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "5.8.2",
+        "old": "5.8.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "xz-5.8.2.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "2a3ffdf2e01da915796682e068faeb442107d2e883cb314053ee434f49249da4",
+      "exists_in_core": true,
+      "new_sha256": "2a3ffdf2e01da915796682e068faeb442107d2e883cb314053ee434f49249da4",
+      "old_lock_sha256": "2a3ffdf2e01da915796682e068faeb442107d2e883cb314053ee434f49249da4"
+    },
+    "spec_file": "xz.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "xz",
+  "run_id": "20260427T175349Z"
+}

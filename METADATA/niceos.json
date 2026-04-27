@@ -1,0 +1,95 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:xz:xz:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "xz = 5.8.2-1",
+      "xz-libs = 5.8.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/xz@5.8.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "eeccc80b47919b70b23615806db42492c080cbdc2e30cc4bee69e20b80e89d2b",
+  "metadata_format": 2,
+  "package_dir": "xz",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/xz.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "xz-5.8.2.tar.xz",
+        "gost12": "def96e12f84e61a2c3f0ff75193ff5d2acf47fce3b958ceea44dddf27308b762",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "xz-5.8.2.tar.xz",
+        "remote_url": "https://tukaani.org/xz/xz-5.8.2.tar.xz",
+        "sha256": "890966ec3f5d5cc151077879e157c0593500a522f413ac50ba26d22a9a145214",
+        "size": 1511132,
+        "token": "https://tukaani.org/xz/xz-5.8.2.tar.xz",
+        "wanted": "xz-5.8.2.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.8.2-1",
+    "gost12": "1731c7ef2ddf4599422181089b216a344ab76d20e0738059d624ca13bc8b4a6b",
+    "license": "Public Domain AND 0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later",
+    "name_tag": "xz",
+    "preprocessed_sha256": "22df9b12104657bf8af097c3b386c05ce0a9c5849af85308204775cb1ccc09bd",
+    "release": "1",
+    "sha256": "2a3ffdf2e01da915796682e068faeb442107d2e883cb314053ee434f49249da4",
+    "summary": "Data compression utilities for XZ and LZMA formats",
+    "url": "https://tukaani.org/xz",
+    "version": "5.8.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "tukaani.org"
+    ]
+  }
+}
